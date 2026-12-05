@@ -1,0 +1,19 @@
+# fieldservice-csv-download-java
+
+> Java field-service export service that signs CSV downloads and renders the matching report document.
+
+## What this repository proves
+
+User outcome: A small Java service showing the business decision and the exact storage signing boundary for a field-service CSV export.
+Use case: field-service-report-export
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.storage.object.presign`
+
+Infrai capabilities used: storage.bucket.create, storage.object.presign, pdf.generate
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/fieldservice/ExportDecisionTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
